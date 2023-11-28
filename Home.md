@@ -1,4 +1,4 @@
-Deployments by environment:
-* [Dev](https://github.com/bromba-noesis/test/wiki/Development_Deployments)
-* [Qua](https://github.com/bromba-noesis/test/wiki/Quality_Deployments)
-* [Prd](https://github.com/bromba-noesis/test/wiki/Production_Deployments)
+Projects:
+* [aaa](https://github.com/bromba-noesis/wiki/wiki/aaa_Home)
+* [bbb](https://github.com/bromba-noesis/wiki/wiki/bbb_Home)
+* [ddd](https://github.com/bromba-noesis/wiki/wiki/ddd_Home)
